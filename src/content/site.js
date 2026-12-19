@@ -55,17 +55,9 @@ export const PLAUSIBLE_SRC = 'https://plausible.io/js/pa-TFe2q9zANEWpbEbfrsjzG.j
 // External destinations, kept here so a moved URL is a one-line fix. Verified
 // against the live sites; docs paths are case-sensitive (/Workers/, /Peer/).
 export const LINKS = {
-    puter: 'https://puter.com/',
     docs: 'https://docs.puter.com/',
     puterJs: 'https://docs.puter.com/getting-started/',
-    workers: 'https://docs.puter.com/Workers/',
-    peer: 'https://docs.puter.com/Peer/',
-    userPays: 'https://docs.puter.com/user-pays-model/',
-    // The builder and the underlying Puter platform have separate repositories.
-    builderGithub: 'https://github.com/HeyPuter/builder',
-    puterGithub: 'https://github.com/HeyPuter/puter',
-    x: 'https://x.com/HeyPuter',
-    discord: 'https://discord.com/invite/PQcx7Teh8u',
+    builderGithub: 'https://github.com/kizzydamon/builder',
 };
 
 // Header navigation, in priority order. Also the primary internal-link graph:

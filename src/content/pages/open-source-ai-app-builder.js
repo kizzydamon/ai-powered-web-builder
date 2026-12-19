@@ -82,7 +82,7 @@ export default {
             items: [
                 {
                     title: 'Clone the repository',
-                    body: '`git clone https://github.com/HeyPuter/builder` downloads the builder source to your computer.',
+                    body: '`git clone https://github.com/kizzydamon/builder` downloads the builder source to your computer.',
                 },
                 {
                     title: 'Install dependencies',
