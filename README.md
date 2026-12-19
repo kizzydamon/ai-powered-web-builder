@@ -1,8 +1,6 @@
 <h3 align="center"><img width="100" alt="Build logo" src="./icon-256.png"></h3>
 <h3 align="center">AI Builder For Creating Sites and Apps!</h3>
 
-<h3 align="center"><img style="border-radius:5px;" alt="screenshot" src="./src/screenshots/gh.png"></h3>
-
 <br>
 
 ## AI Builder
