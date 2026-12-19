@@ -1,19 +1,6 @@
 <h3 align="center"><img width="100" alt="Build logo" src="./icon-256.png"></h3>
 <h3 align="center">AI Builder For Creating Sites and Apps!</h3>
 
-<p align="center">
-    <a href="https://builder.puter.com/"><strong>« LIVE DEMO »</strong></a>
-    <br />
-    <br />
-    <a href="https://builder.puter.com">Official Site</a>
-    ·
-    <a href="https://puter.com">Puter.com</a>
-    ·
-    <a href="https://developer.puter.com/">Developers</a>
-    ·
-    <a href="https://twitter.com/HeyPuter">X</a>
-</p>
-
 <h3 align="center"><img style="border-radius:5px;" alt="screenshot" src="./src/screenshots/gh.png"></h3>
 
 <br>
@@ -31,7 +18,7 @@ AI Builder uses <a href="https://developer.puter.com/">Puter.js</a> to provide e
 Go from an idea to a working website or application in your browser. AI Builder brings creation, editing, and publishing together in one place.
 
 - **Build with AI:** Describe what you want in plain language and turn it into a website or application, without coding or any technical knowledge.
-- **Secure and scalable apps:** Built on <a href="https://github.com/HeyPuter/puter">Puter's Open-source Internet OS</a> technology, your apps will run securely and scale effortlessly without requiring you to manage infrastructure or API keys.
+- **Secure and scalable apps:** Your apps will run securely and scale effortlessly without requiring you to manage infrastructure or API keys.
 - **Batteries included:** Authentication, storage, databases, AI, networking, realtime capabilities, and serverless functions, all handled seamlessly by Puter.js.
 - **Publish and share:** Publish your project to a public URL when you're ready to share it with the world.
 - **Live preview:** See your project take shape and try it out as you make changes.
@@ -49,7 +36,7 @@ Follow the steps below to start building your first website or app.
 ### 💻 Installation
 
 ```bash
-git clone https://github.com/HeyPuter/builder
+git clone https://github.com/kizzydamon/ai-powered-web-builder
 cd builder
 npm install
 npm run dev
@@ -57,23 +44,9 @@ npm run dev
 
 <br>
 
-### 🌐 Live Demo
+- Bug report or feature request? Please [open an issue](https://github.com/kizzydamon/ai-powered-web-builder/issues/new/choose).
 
-Check out the live demo of AI Builder at [https://builder.puter.com/](https://builder.puter.com/).
-
-<br>
-
-
-## Support
-
-Connect with the maintainers and community through these channels:
-
-- Bug report or feature request? Please [open an issue](https://github.com/HeyPuter/builder/issues/new/choose).
-- X (Twitter): [x.com/HeyPuter](https://x.com/HeyPuter)
-- Security issues or abuse reports? [security@puter.com](mailto:security@puter.com)
-- Email maintainers at [hi@puter.com](mailto:hi@puter.com)
-
-We are always happy to help you with any questions you may have. Don't hesitate to ask!
+I am always happy to help you with any questions you may have. Don't hesitate to ask!
 
 <br/>
 
